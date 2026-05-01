@@ -1,0 +1,10 @@
+# Ignore the large Terasic resource files and images
+Terasic_img/
+Terasic_Files/
+qInstaller/
+qpro/
+
+# Ignore common FPGA/Docker artifacts
+*.img
+*.zip
+*.tar.gz
